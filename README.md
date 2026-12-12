@@ -1,5 +1,6 @@
 # Log-File-Analyzer
 A C++ Log File Analyzer that uses STL containers to process server logs, analyze log-level frequencies, track IP addresses, filter error messages, search keywords, and calculate requests within specified time intervals. Demonstrates file handling, OOP, and STL concepts.
+
 1. Brief About the Project
 The Log File Analyzer is a C++ based application used to read, process, and analyze server log files. It uses STL containers such as Vector, Map, Unordered Map, and Multimap to store and organize log information efficiently.
 
@@ -17,7 +18,7 @@ Main operations:
 7. Search log messages using keywords.
 8. Calculate requests within a specified time window.
 3. Overview of Project Files
-4. 
+
 File Name	Description
 main.cpp	Main function that executes the program and accepts user input.
 LogEntry.h	Defines the LogEntry structure to store timestamp, log level, IP address, and message.
